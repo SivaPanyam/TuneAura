@@ -137,8 +137,6 @@ Sign up page & Login page
 User interface of the application
 <img width="1883" height="888" alt="Screenshot 2025-12-21 115958" src="https://github.com/user-attachments/assets/0e47e9a3-04b7-40cf-8541-c8e6fa94e5bd" />
 
-manual mood selector
+manual mood selector, features layout and mood detection
 <img width="546" height="891" alt="Screenshot 2025-12-21 120049" src="https://github.com/user-attachments/assets/27f728c3-bdc9-4d23-bff7-992192636aed" />
-
-features layout and mood detection
 <img width="319" height="929" alt="Screenshot 2025-12-21 120031" src="https://github.com/user-attachments/assets/6bb6263e-81d4-4dd3-b39f-b4b490c59611" />
