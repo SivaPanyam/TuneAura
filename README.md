@@ -2,7 +2,6 @@
 
 TuneAura is a modern, mood-based music recommendation application. It uses your device's camera to detect your facial emotion and curates a unique playlist that matches your current vibe.
 
-![TuneAura Screenshot](placeholder.png) 
 *(Note: You can replace `placeholder.png` with a screenshot of your application)*
 
 ---
