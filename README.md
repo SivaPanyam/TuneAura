@@ -125,3 +125,8 @@ Follow these instructions to get a copy of the project up and running on your lo
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+
+
+Images/Pictures of the webpage
+Landing page
+_<img width="1879" height="905" alt="Screenshot 2025-12-21 115746" src="https://github.com/user-attachments/assets/c13db08f-061f-466d-b16a-78f2f5f20b57" />
